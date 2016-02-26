@@ -1,4 +1,4 @@
-# `z0s` __stylesheet__
+# `z0s()` _stylesheet injection_
 
 ### Cross-browser stylesheet injection
 
